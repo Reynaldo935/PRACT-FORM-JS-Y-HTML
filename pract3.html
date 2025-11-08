@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso a Datos de Formularios en JavaScript</title>
+    <link rel="stylesheet" href="formulario HTML desde JavaScript.css">
+</head>
+<body>
+    <header>
+        <h1>Acceso a Datos de Formularios en JavaScript</h1>
+        <p>Llena el formulario y envíalo para ver cómo se capturan los datos.</p>
+    </header>
+
+    <main>
+        <form id="miFormulario" onsubmit="return procesarFormulario()">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido">
+
+            <label>Sexo:</label>
+            <input type="radio" id="masculino" name="sexo" value="m">
+            <label for="masculino">Masculino</label>
+            <input type="radio" id="femenino" name="sexo" value="f">
+            <label for="femenino">Femenino</label>
+
+            <label for="condiciones">Acepta condiciones:</label>
+            <input type="checkbox" id="condiciones" name="condiciones">
+
+            <label for="opciones">Selecciona una opción:</label>
+            <select id="opciones" name="opciones">
+                <option value="op1">Opción 1</option>
+                <option value="op2">Opción 2</option>
+                <option value="op3">Opción 3</option>
+            </select>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <section id="resultados">
+            <h2>Resultados</h2>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Basado en el tutorial de acceso a datos de formularios en JavaScript. ¡Verifica la consola para más detalles!</p>
+    </footer>
+
+    <script src="formulario HTML desde JavaScript.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo de Formularios y Eventos en JavaScript</title>
+    <link rel="stylesheet" href="manejo de formularios y eventos en JavaScript.css">
+</head>
+<body>
+    <header>
+        <h1>Manejo de Formularios y Eventos en JavaScript</h1>
+        <p>Interactúa con el formulario y observa los eventos en acción.</p>
+    </header>
+
+    <main>
+        <form id="miFormulario" onsubmit="return guardar()">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" onchange="cambiarNombre()">
+
+            <label>Género:</label>
+            <input type="radio" id="masculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label>
+            <input type="radio" id="femenino" name="genero" value="femenino">
+            <label for="femenino">Femenino</label>
+
+            <label for="acepta">Acepta términos:</label>
+            <input type="checkbox" id="acepta" name="acepta">
+
+            <label for="opcion">Selecciona una opción:</label>
+            <select id="opcion" name="opcion">
+                <option value="opcion1">Opción 1</option>
+                <option value="opcion2">Opción 2</option>
+                <option value="opcion3">Opción 3</option>
+            </select>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <section id="botones-adicionales">
+            <h2>Botones Adicionales</h2>
+            <button onclick="visualizar()">Visualizar Datos</button>
+            <button onclick="cambiar()">Cambiar Contenido</button>
+        </section>
+
+        <section id="resultados">
+            <h2>Resultados</h2>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Basado en el tutorial de formularios y eventos en JavaScript. ¡Experimenta con los eventos!</p>
+    </footer>
+
+    <script src="manejo de formularios y eventos en JavaScript.js"></script>
+</body>
+</html>

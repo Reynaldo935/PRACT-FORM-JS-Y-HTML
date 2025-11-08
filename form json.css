@@ -1,0 +1,152 @@
+/* Estilos generales del body: Fuente, márgenes y fondo para toda la página */
+body {
+    font-family: Arial, sans-serif; /* Fuente legible para texto */
+    margin: 0; /* Sin márgenes externos */
+    padding: 20px; /* Espaciado interno */
+    background-color: #21e0ba; /* Fondo verde azulado */
+}
+
+/* Contenedor principal: Centra y da estilo al formulario y elementos */
+.container {
+    max-width: 800px; /* Ancho máximo para responsividad */
+    margin: 0 auto; /* Centrado horizontal */
+    background-color: rgb(0, 0, 0); /* Fondo al rededor de los botones y formulario en su contenido */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra para profundidad */
+     color: white; /* Texto blanco para contraste */
+}
+
+/* Botones superiores: Layout horizontal con espacio entre botones */
+.top-buttons {
+    display: flex; /* Flexbox para alinear horizontalmente */
+    gap: 10px; /* Espacio entre botones */
+    margin-bottom: 20px; /* Separación inferior */
+    flex-wrap: wrap; /* Permite saltos de línea en pantallas pequeñas */
+}
+
+/* Estilos base para botones: Padding, bordes, cursor para interactividad */
+.btn {
+    padding: 10px 20px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    border-radius: 4px; /* Bordes redondeados */
+    cursor: pointer; /* Cursor de mano al hover */
+    font-size: 14px; /* Tamaño de fuente */
+    font-weight: bold; /* Negrita */
+}
+
+/* Colores específicos para cada botón: Azul para nuevo, verde para guardar, etc. */
+.btn-nuevo { background-color: #007bff; color: white; } /* Azul para nuevo */
+.btn-guardar { background-color: #28a745; color: white; } /* Verde para guardar */
+.btn-actualizar { background-color: #ffc107; color: black; } /* Amarillo para actualizar */
+.btn-cancelar { background-color: #6c757d; color: white; } /* Gris para cancelar */
+.btn-eliminar { background-color: #dc3545; color: white; } /* Rojo para eliminar */
+.btn-buscar { background-color: #17a2b8; color: white; } /* Cyan para buscar */
+.btn-aleatorio { background-color: #6f42c1; color: white; } /* Púrpura para aleatorio */
+.btn-cargar { background-color: #fd7e14; color: white; } /* Naranja para cargar por ID */
+.btn-mostrar { background-color: #20c997; color: white; margin-top: 10px; } /* Verde claro para mostrar todos */
+
+/* Hover para botones: Reduce opacidad para feedback visual */
+.btn:hover { opacity: 0.8; }
+
+/* Campo de búsqueda: Layout flex con input y botones */
+.search-field {
+    position: relative; /* Para posicionar el icono */
+    margin-bottom: 20px; /* Separación inferior */
+    display: flex; /* Flexbox para alinear elementos */
+    gap: 10px; /* Espacio entre elementos */
+    flex-wrap: wrap; /* Salto de línea en móviles */
+}
+
+/* Input de búsqueda: Ancho flexible, padding para icono */
+.search-input {
+    flex: 1; /* Ocupa espacio disponible */
+    padding: 10px 40px 10px 10px; /* Espaciado, dejando espacio para icono */
+    border: 1px solid #ccc; /* Borde gris */
+    border-radius: 4px; /* Bordes redondeados */
+    font-size: 14px; /* Tamaño de fuente */
+}
+
+/* Icono de búsqueda: Posicionado absolutamente en el input */
+.search-icon {
+    position: absolute; /* Posición absoluta respecto al padre */
+    right: 10px; /* A la derecha */
+    top: 50%; /* Centro vertical */
+    transform: translateY(-50%); /* Ajuste fino */
+    font-size: 18px; /* Tamaño del emoji */
+}
+
+/* Grupos de formulario: Margen inferior para separación */
+.form-group {
+    margin-bottom: 15px; /* Espacio entre campos */
+}
+
+/* Labels: Negrita para destacar */
+label {
+    display: block; /* Bloque para salto de línea */
+    margin-bottom: 5px; /* Espacio inferior */
+    font-weight: bold; /* Negrita */
+}
+
+/* Inputs y selects: Ancho completo, padding, bordes */
+.form-input, .form-select, .form-textarea {
+    width: 100%; /* Ancho completo */
+    padding: 10px; /* Espaciado interno */
+    border: 1px solid #ccc; /* Borde gris */
+    border-radius: 4px; /* Bordes redondeados */
+    font-size: 14px; /* Tamaño de fuente */
+}
+
+/* Textarea específica: Altura fija para notas */
+.form-textarea {
+    height: 80px; /* Altura para texto largo */
+    resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+/* Grupo de radios: Flex horizontal con espacio */
+.radio-group {
+    display: flex; /* Flexbox horizontal */
+    gap: 20px; /* Espacio entre opciones */
+}
+
+/* Radios: Margen derecho para label */
+.radio-group input[type="radio"] {
+    margin-right: 5px; /* Espacio entre radio y label */
+}
+
+/* Área de output: Scrollable para listas largas, fondo gris claro */
+/*donde se muestra el json*/
+.output-area {
+    margin-top: 20px; /* Separación superior */
+    padding: 10px; /* Espaciado interno */
+    background-color: #1ba1bb; /* Fondo azulado con el contenido json  */
+    border: 1px solid #ccc; /* Borde */
+    border-radius: 4px; /* Bordes redondeados */
+    max-height: 300px; /* Altura máxima */
+    overflow-y: auto; /* Scroll vertical si excede */
+    white-space: pre-wrap; /* Preserva saltos de línea y espacios */
+    font-family: monospace; /* Fuente monoespaciada para JSON */
+    color: white; /* Texto blanco para contraste */
+}
+
+/* Paginación: Centrada, con botones básicos */
+.pagination {
+    display: flex; /* Flexbox centrado */
+    justify-content: center; /* Centro horizontal */
+    gap: 10px; /* Espacio entre botones */
+    margin-top: 20px; /* Separación superior */
+}
+
+/* Botones de página: Estilo básico */
+.page-btn {
+    padding: 8px 12px; /* Espaciado */
+    border: 1px solid #ccc; /* Borde */
+    background-color: white; /* Fondo blanco */
+    cursor: pointer; /* Cursor de mano */
+    border-radius: 4px; /* Bordes redondeados */
+}
+
+/* Hover para botones de página: Cambio de fondo */
+.page-btn:hover {
+    background-color: #139db0; /* Gris claro al hover */
+}

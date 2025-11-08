@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Juegos Battle Royale - Álbum y Formulario</title>
+<link rel="stylesheet" href="battle royale.css" />
+</head>
+<body>
+  <div id="background-carousel" aria-hidden="true">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <header>
+    <div class="logo">🎮 BattleRoyale</div>
+    <nav role="navigation" aria-label="Menú principal">
+      <ul>
+        <li><a href="#" class="active" aria-current="page">Inicio</a></li>
+        <li><a href="#">Agregar</a></li>
+        <li><a href="#">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <table aria-label="Tabla de juegos">
+      <thead>
+        <tr>
+          <th>Juego</th>
+          <th>Foto Juego</th>
+          <th>Foto Desarrollador</th>
+          <th>Creador</th>
+          <th>Desarrollada Por</th>
+          <th>Fecha Lanzamiento</th>
+          <th>Edad Dirigida</th>
+          <th>Opciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-cuerpo">
+        <!-- Filas dinámicas aquí -->
+      </tbody>
+    </table>
+
+    <section id="form-container" aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Agregar Juego Battle Royale</h2>
+
+      <label for="input-nombre">Nombre del juego:</label>
+      <input type="text" id="input-nombre" placeholder="Ej. Free Fire" />
+
+      <label for="input-creador">Creador:</label>
+      <input type="text" id="input-creador" placeholder="Ej. Garena" />
+
+      <label for="input-desarrolladora">Desarrollada por:</label>
+      <input type="text" id="input-desarrolladora" placeholder="Ej. 111dots Studio" />
+
+      <label for="input-fecha">Fecha de lanzamiento:</label>
+      <input type="date" id="input-fecha" />
+
+      <label for="input-img-juego">Foto del juego (URL):</label>
+      <input type="text" id="input-img-juego" placeholder="URL imagen juego" />
+
+      <label for="input-img-desarrolladora">Foto del desarrollador (URL):</label>
+      <input type="text" id="input-img-desarrolladora" placeholder="URL imagen desarrollador" />
+
+      <fieldset style="margin-top: 15px;">
+        <legend>Edad dirigida:</legend>
+        <div class="radio-group">
+          <label><input type="radio" name="edad" value="17 a 21 años" /> 17 a 21 años</label>
+          <label><input type="radio" name="edad" value="Mayores de edad" /> Mayores de edad</label>
+        </div>
+      </fieldset>
+
+      <div class="buttons">
+        <button class="btn-nuevo" id="boton-nuevo" type="button">Nuevo</button>
+        <button class="btn-agregar" id="boton-agregar" type="button">Agregar</button>
+        <button class="btn-cancelar" id="boton-cancelar" type="button">Cancelar</button>
+      </div>
+    </section>
+  </main>
+
+<script src="battle royale.js"></script>
+</body>
+</html>

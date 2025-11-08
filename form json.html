@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Estudiante Avanzado</title>
+    <!-- Enlace al CSS: Define estilos para layout, botones, formulario y output -->
+    <link rel="stylesheet" href="form json.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Botones superiores: Permiten acciones como nuevo, guardar, etc. -->
+        <div class="top-buttons">
+            <button id="nuevo" class="btn btn-nuevo">Nuevo</button> <!-- Limpia el formulario para un nuevo registro -->
+            <button id="guardar" class="btn btn-guardar">Guardar</button> <!-- Guarda datos en JSON/array, valida y asigna ID -->
+            <button id="actualizar" class="btn btn-actualizar">Actualizar</button> <!-- Actualiza un registro existente por ID -->
+            <button id="cancelar" class="btn btn-cancelar">Cancelar</button> <!-- Limpia el formulario sin guardar -->
+            <button id="eliminar" class="btn btn-eliminar">Eliminar</button> <!-- Elimina el último registro con confirmación -->
+        </div>
+        
+        <!-- Campo de búsqueda: Permite filtrar registros por nombre, apellido o ID -->
+        <div class="search-field">
+            <input type="text" id="filter" placeholder="Buscar por nombre, apellido o ID..." class="search-input"> <!-- Input para término de búsqueda -->
+            <button id="buscar" class="btn btn-buscar">Buscar</button> <!-- Ejecuta búsqueda y muestra resultados en página -->
+            <button id="buscar-aleatorio" class="btn btn-aleatorio">Buscar Aleatorio</button> <!-- Carga un registro al azar en el formulario -->
+            <button id="cargar-id" class="btn btn-cargar">Cargar por ID</button> <!-- Carga un registro específico por ID al formulario -->
+            <span class="search-icon">🔍</span> <!-- Icono decorativo para búsqueda -->
+        </div>
+        
+        <!-- Formulario: Campos para ingresar datos del estudiante -->
+        <form id="student-form" class="form">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label> <!-- Campo obligatorio, solo letras -->
+                <input type="text" id="nombre" name="nombre" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="apellido">Apellido:</label> <!-- Campo obligatorio, solo letras -->
+                <input type="text" id="apellido" name="apellido" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label> <!-- Campo obligatorio, formato email -->
+                <input type="email" id="email" name="email" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="fecha-nacimiento">Fecha de Nacimiento:</label> <!-- Campo obligatorio, fecha válida no futura -->
+                <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="direccion">Dirección:</label> <!-- Campo opcional -->
+                <input type="text" id="direccion" name="direccion" class="form-input">
+            </div>
+            
+            <div class="form-group">
+                <label for="notas">Notas:</label> <!-- Campo opcional para comentarios -->
+                <textarea id="notas" name="notas" class="form-textarea"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="carrera">Carrera:</label> <!-- Selección de carrera -->
+                <select id="carrera" name="carrera" class="form-select">
+                    <option value="">Seleccione</option>
+                    <option value="ingenieria">Ingeniería</option>
+                    <option value="medicina">Medicina</option>
+                    <option value="derecho">Derecho</option>
+                    <option value="arquitectura">Arquitectura</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Sexo:</label> <!-- Radio buttons para sexo -->
+                <div class="radio-group">
+                    <input type="radio" id="masculino" name="sexo" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" id="femenino" name="sexo" value="femenino">
+                    <label for="femenino">Femenino</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <input type="checkbox" id="egresado" name="egresado"> <!-- Checkbox para egresado -->
+                <label for="egresado">¿Egresado?</label>
+            </div>
+        </form>
+        
+        <!-- Área de output: Muestra resultados JSON, búsquedas, etc., en la página -->
+        <div id="output" class="output-area"></div> <!-- Div para mostrar texto formateado de JSON/resultados -->
+        
+        <!-- Botón para mostrar todos los registros JSON -->
+        <button id="mostrar-todos" class="btn btn-mostrar">Mostrar Todos los Registros</button> <!-- Muestra el JSON completo en output -->
+        
+        <!-- Paginación: Placeholders para navegación (no implementada aún) -->
+        <div class="pagination">
+            <button class="page-btn">&lt;&lt;</button> <!-- Placeholder para primera página -->
+            <button class="page-btn">&lt;</button> <!-- Placeholder para página anterior -->
+            <button class="page-btn">&gt;</button> <!-- Placeholder para página siguiente -->
+            <button class="page-btn">&gt;&gt;</button> <!-- Placeholder para última página -->
+        </div>
+    </div>
+    
+    <!-- Script JS: Maneja lógica, validaciones, JSON, etc. -->
+    <script src="form json.js"></script>
+</body>
+</html>

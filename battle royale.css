@@ -1,0 +1,273 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  background: #111;
+  overflow-x: hidden;
+}
+
+/* CARRUSEL BACKGROUND (fullscreen con animación y transiciones) */
+#background-carousel {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+#background-carousel div {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center center;
+  opacity: 0;
+  animation: fadeBG 36s infinite;
+  animation-timing-function: ease-in-out;
+}
+
+#background-carousel div:nth-child(1) {
+  background-image: url('https://via.placeholder.com/1600x900/293241/ffffff?text=Free+Fire');
+  animation-delay: 0s;
+}
+#background-carousel div:nth-child(2) {
+  background-image: url('https://via.placeholder.com/1600x900/3D5A80/ffffff?text=Clash+Royale');
+  animation-delay: 6s;
+}
+#background-carousel div:nth-child(3) {
+  background-image: url('https://via.placeholder.com/1600x900/EE6C4D/ffffff?text=Fortnite');
+  animation-delay: 12s;
+}
+#background-carousel div:nth-child(4) {
+  background-image: url('https://via.placeholder.com/1600x900/98C1D9/ffffff?text=PUBG+Mobile');
+  animation-delay: 18s;
+}
+#background-carousel div:nth-child(5) {
+  background-image: url('https://via.placeholder.com/1600x900/FF6F61/ffffff?text=Sausage+Man');
+  animation-delay: 24s;
+}
+#background-carousel div:nth-child(6) {
+  background-image: url('https://via.placeholder.com/1600x900/008080/ffffff?text=Bright+Light');
+  animation-delay: 30s;
+}
+
+@keyframes fadeBG {
+  0%, 16.66% {opacity: 1;}
+  20%, 96.66% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+/* HEADER / NAV */
+header {
+  background-color: #242424dd;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.5em;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #fffddd;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1em;
+  padding-bottom: 5px;
+  border-bottom: 3px solid transparent;
+  transition: border-bottom 0.3s, color 0.3s;
+}
+nav a:hover,
+nav a.active {
+  color: #00adb5;
+  border-bottom: 3px solid #00adb5;
+}
+
+/* CONTENEDOR CENTRAL */
+main {
+  max-width: 1200px;
+  margin: 2rem auto 4rem;
+  background: rgba(255 255 255 / 0.9);
+  box-shadow: 0 8px 30px rgb(27 38 47 / 0.2);
+  border-radius: 15px;
+  padding: 25px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* TABLA */
+table {
+  border-collapse: collapse;
+  width: 65%;
+  min-width: 500px;
+  box-shadow: 0 0 20px rgb(0 0 0 / 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+thead {
+  background: #00adb5;
+  color: white;
+}
+th, td {
+  padding: 15px 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+  font-size: 0.9rem;
+}
+tbody tr:hover {
+  background: #e0f7f9;
+}
+
+/* Para las columnas con imágenes */
+td.img-cell {
+  width: 80px;
+  text-align: center;
+}
+td.img-cell img {
+  width: 50px;
+  height: 30px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid #bbb;
+}
+
+/* Botón Eliminar pequeño */
+.btn-eliminar {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+.btn-eliminar:hover {
+  background-color: #aa2e25;
+}
+
+/* FORMULARIO */
+#form-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px 25px;
+  box-shadow: 0 8px 30px rgb(27 38 47 / 0.12);
+  flex: 1 1 300px;
+  min-width: 320px;
+}
+
+#form-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #999;
+  border-radius: 7px;
+  font-size: 1rem;
+}
+
+.radio-group {
+  margin-top: 8px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.radio-group label {
+  font-weight: normal;
+  cursor: pointer;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+  min-width: 100px;
+}
+.btn-nuevo {
+  background-color: #3b82f6;
+  color: white;
+}
+.btn-nuevo:hover {
+  background-color: #265dd7;
+}
+.btn-agregar {
+  background-color: #16a34a;
+  color: white;
+}
+.btn-agregar:hover {
+  background-color: #0f7c31;
+}
+.btn-cancelar {
+  background-color: #ef4444;
+  color: white;
+}
+.btn-cancelar:hover {
+  background-color: #ba2c2c;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  main {
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+  }
+  table {
+    width: 100%;
+  }
+  #form-container {
+    min-width: auto;
+    width: 100%;
+  }
+}

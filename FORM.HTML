@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Estudiante</title>
+    <link rel="stylesheet" href="FORM.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-buttons">
+            <button id="nuevo" class="btn btn-nuevo">Nuevo</button>
+            <button id="guardar" class="btn btn-guardar">Guardar</button>
+            <button id="cancelar" class="btn btn-cancelar">Cancelar</button>
+            <button id="eliminar" class="btn btn-eliminar">Eliminar</button>
+        </div>
+        
+        <div class="search-field">
+            <input type="text" id="filter" placeholder="Filtrar por nombre o apellido..." class="search-input">
+            <button id="buscar" class="btn btn-buscar">Buscar</button>
+            <button id="buscar-aleatorio" class="btn btn-aleatorio">Buscar Aleatorio</button>
+            <span class="search-icon">🔍</span>
+        </div>
+        
+        <form id="student-form" class="form">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" class="form-input">
+            </div>
+            
+            <div class="form-group">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" class="form-input">
+            </div>
+            
+            <div class="form-group">
+                <label for="carrera">Carrera:</label>
+                <select id="carrera" name="carrera" class="form-select">
+                    <option value="">Seleccione</option>
+                    <option value="ingenieria">Ingeniería</option>
+                    <option value="medicina">Medicina</option>
+                    <option value="derecho">Derecho</option>
+                    <option value="arquitectura">Arquitectura</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Sexo:</label>
+                <div class="radio-group">
+                    <input type="radio" id="masculino" name="sexo" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" id="femenino" name="sexo" value="femenino">
+                    <label for="femenino">Femenino</label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <input type="checkbox" id="egresado" name="egresado">
+                <label for="egresado">¿Egresado?</label>
+            </div>
+        </form>
+        
+        <div class="pagination">
+            <button class="page-btn">&lt;&lt;</button>
+            <button class="page-btn">&lt;</button>
+            <button class="page-btn">&gt;</button>
+            <button class="page-btn">&gt;&gt;</button>
+        </div>
+    </div>
+    
+    <script src="FORM.js"></script>
+</body>
+</html>
